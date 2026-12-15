@@ -619,6 +619,32 @@
   --c306sketch: url(assets/images/pouceothon03_01.png);
   --c307oeuvre: url(assets/images/pouceothon04_02.png);
   --c307sketch: url(assets/images/pouceothon04_01.png);
+  --c308oeuvre: url(assets/images/normandie_02.png);
+  --c308sketch: url(assets/images/normandie_01.png);
+  --c309oeuvre: url(assets/images/party2026_02.png);
+  --c309sketch: url(assets/images/party2026_01.png);
+  --c310oeuvre: url(assets/images/pouceothonA_02.png);
+  --c310sketch: url(assets/images/pouceothonA_01.png);
+  --c311oeuvre: url(assets/images/pouceothonB_02.png);
+  --c311sketch: url(assets/images/pouceothonB_01.png);
+  --c312oeuvre: url(assets/images/spartans_02.png);
+  --c312sketch: url(assets/images/spartans_01.png);
+  --c313oeuvre: url(assets/images/vietnam_02.png);
+  --c313sketch: url(assets/images/vietnam_01.png);
+  --c314oeuvre: url(assets/images/waterloo_02.png);
+  --c314sketch: url(assets/images/waterloo_01.png);
+  --c315oeuvre: url(assets/images/wowbearattack_02.png);
+  --c315sketch: url(assets/images/wowbearattack_01.png);
+  --c316oeuvre: url(assets/images/wowburban_02.png);
+  --c316sketch: url(assets/images/wowburban_01.png);
+  --c317oeuvre: url(assets/images/wowforfanden_02.png);
+  --c317sketch: url(assets/images/wowforfanden_01.png);
+  --c318oeuvre: url(assets/images/wowguilde_02.png);
+  --c318sketch: url(assets/images/wowguilde_01.png);
+  --c319oeuvre: url(assets/images/wowjus_02.png);
+  --c319sketch: url(assets/images/wowjus_01.png);
+  --c320oeuvre: url(assets/images/yavin_02.png);
+  --c320sketch: url(assets/images/yavin_01.png);
 }
 
 .tableau {
@@ -4041,6 +4067,149 @@
   --color1: var(--carte2);
   --tableau: var(--c307sketch);
 }
+.oeuvre.c308 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c308oeuvre);
+}
+.sketch.c308 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c308sketch);
+}
+
+.oeuvre.c309 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c309oeuvre);
+}
+.sketch.c309 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c309sketch);
+}
+
+.oeuvre.c310 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c310oeuvre);
+}
+.sketch.c310 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c310sketch);
+}
+
+.oeuvre.c311 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c311oeuvre);
+}
+.sketch.c311 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c311sketch);
+}
+
+.oeuvre.c312 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c312oeuvre);
+}
+.sketch.c312 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c312sketch);
+}
+
+.oeuvre.c313 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c313oeuvre);
+}
+.sketch.c313 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c313sketch);
+}
+
+.oeuvre.c314 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c314oeuvre);
+}
+.sketch.c314 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c314sketch);
+}
+
+.oeuvre.c315 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c315oeuvre);
+}
+.sketch.c315 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c315sketch);
+}
+
+.oeuvre.c316 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c316oeuvre);
+}
+.sketch.c316 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c316sketch);
+}
+
+.oeuvre.c317 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c317oeuvre);
+}
+.sketch.c317 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c317sketch);
+}
+
+.oeuvre.c318 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c318oeuvre);
+}
+.sketch.c318 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c318sketch);
+}
+
+.oeuvre.c319 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c319oeuvre);
+}
+.sketch.c319 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c319sketch);
+}
+
+.oeuvre.c320 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c320oeuvre);
+}
+.sketch.c320 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c320sketch);
+}
+
 
 
 
