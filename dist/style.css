@@ -645,6 +645,8 @@
   --c319sketch: url(assets/images/wowjus_01.png);
   --c320oeuvre: url(assets/images/yavin_02.png);
   --c320sketch: url(assets/images/yavin_01.png);
+  --c321oeuvre: url(assets/images/princessmononoke_02.png);
+  --c321sketch: url(assets/images/princessmononoke_01.png);
 }
 
 .tableau {
@@ -4209,6 +4211,17 @@
   --color1: var(--carte2);
   --tableau: var(--c320sketch);
 }
+.oeuvre.c321 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c321oeuvre);
+}
+.sketch.c321 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c321sketch);
+}
+
 
 
 
