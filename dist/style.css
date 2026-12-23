@@ -647,6 +647,14 @@
   --c320sketch: url(assets/images/yavin_01.png);
   --c321oeuvre: url(assets/images/princessmononoke_02.png);
   --c321sketch: url(assets/images/princessmononoke_01.png);
+  --c322oeuvre: url(assets/images/clasementdma_02.png);
+  --c322sketch: url(assets/images/clasementdma_01.png);
+  --c323oeuvre: url(assets/images/clasementdmb_02.png);
+  --c323sketch: url(assets/images/clasementdmb_01.png);
+  --c324oeuvre: url(assets/images/coraline_02.png);
+  --c324sketch: url(assets/images/coraline_01.png);
+  --c325oeuvre: url(assets/images/spiritedaway_02.png);
+  --c325sketch: url(assets/images/spiritedaway_01.png);
 }
 
 .tableau {
@@ -4221,6 +4229,50 @@
   --color1: var(--carte2);
   --tableau: var(--c321sketch);
 }
+.oeuvre.c322 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c322oeuvre);
+}
+.sketch.c322 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c322sketch);
+}
+
+.oeuvre.c323 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c323oeuvre);
+}
+.sketch.c323 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c323sketch);
+}
+
+.oeuvre.c324 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c324oeuvre);
+}
+.sketch.c324 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c324sketch);
+}
+
+.oeuvre.c325 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c325oeuvre);
+}
+.sketch.c325 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c325sketch);
+}
+
 
 
 
