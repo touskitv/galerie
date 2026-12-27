@@ -659,6 +659,18 @@
   --c326sketch: url(assets/images/irongiant_01.png);
   --c327oeuvre: url(assets/images/lcasr_02.png);
   --c327sketch: url(assets/images/lcasr_01.png);
+  --c328oeuvre: url(assets/images/lcasra_02.png);
+  --c328sketch: url(assets/images/lcasra_01.png);
+  --c329oeuvre: url(assets/images/lcasrb_02.png);
+  --c329sketch: url(assets/images/lcasrb_01.png);
+  --c330oeuvre: url(assets/images/lcasrc_02.png);
+  --c330sketch: url(assets/images/lcasrc_01.png);
+  --c331oeuvre: url(assets/images/lcasrd_02.png);
+  --c331sketch: url(assets/images/lcasrd_01.png);
+  --c332oeuvre: url(assets/images/lcasre_02.png);
+  --c332sketch: url(assets/images/lcasre_01.png);
+  --c333oeuvre: url(assets/images/lcasrf_02.png);
+  --c333sketch: url(assets/images/lcasrf_01.png);
 }
 
 .tableau {
@@ -4297,6 +4309,72 @@
   --color1: var(--carte2);
   --tableau: var(--c327sketch);
 }
+.oeuvre.c328 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c328oeuvre);
+}
+.sketch.c328 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c328sketch);
+}
+
+.oeuvre.c329 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c329oeuvre);
+}
+.sketch.c329 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c329sketch);
+}
+
+.oeuvre.c330 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c330oeuvre);
+}
+.sketch.c330 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c330sketch);
+}
+
+.oeuvre.c331 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c331oeuvre);
+}
+.sketch.c331 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c331sketch);
+}
+
+.oeuvre.c332 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c332oeuvre);
+}
+.sketch.c332 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c332sketch);
+}
+
+.oeuvre.c333 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c333oeuvre);
+}
+.sketch.c333 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c333sketch);
+}
+
 
 
 
