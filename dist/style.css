@@ -655,6 +655,10 @@
   --c324sketch: url(assets/images/coraline_01.png);
   --c325oeuvre: url(assets/images/spiritedaway_02.png);
   --c325sketch: url(assets/images/spiritedaway_01.png);
+  --c326oeuvre: url(assets/images/irongiant_02.png);
+  --c326sketch: url(assets/images/irongiant_01.png);
+  --c327oeuvre: url(assets/images/lcasr_02.png);
+  --c327sketch: url(assets/images/lcasr_01.png);
 }
 
 .tableau {
@@ -4272,6 +4276,28 @@
   --color1: var(--carte2);
   --tableau: var(--c325sketch);
 }
+.oeuvre.c326 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c326oeuvre);
+}
+.sketch.c326 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c326sketch);
+}
+
+.oeuvre.c327 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c327oeuvre);
+}
+.sketch.c327 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c327sketch);
+}
+
 
 
 
