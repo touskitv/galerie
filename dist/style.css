@@ -675,6 +675,8 @@
   --c334sketch: url(assets/images/lcasrg_01.png);
   --c335oeuvre: url(assets/images/lcasrh_02.png);
   --c335sketch: url(assets/images/lcasrh_01.png);
+  --c336oeuvre: url(assets/images/lcasri_02.png);
+  --c336sketch: url(assets/images/lcasri_01.png);
 }
 
 .tableau {
@@ -4398,6 +4400,17 @@
   --color1: var(--carte2);
   --tableau: var(--c335sketch);
 }
+.oeuvre.c336 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c336oeuvre);
+}
+.sketch.c336 {
+  --color1: var(--carte1);
+  --color1: var(--carte2);
+  --tableau: var(--c336sketch);
+}
+
 
 
 
